@@ -1,5 +1,5 @@
 # Edward Diesta
 
-Forward Deployed Engineer at [Ode](https://ode.com) with Anthropic. Quezon City, PH.
+Forward Deployed Engineer at [Ode with Anthropic](https://ode.com). Quezon City, PH.
 
 [Portfolio](https://edwarddiesta.com)
